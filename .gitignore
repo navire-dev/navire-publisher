@@ -1,0 +1,298 @@
+# =============================================================================
+# Common build artifacts
+# =============================================================================
+
+*.exe
+*.exe~
+*.dll
+*.so
+*.so.*
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+*.out
+*.pdb
+*.dSYM/
+
+bin/
+build/
+dist/
+out/
+
+# =============================================================================
+# Local development
+# =============================================================================
+
+.local
+.env
+.env.*
+!.env.example
+!.env.sample
+
+Makefile.*
+
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# =============================================================================
+# Operating systems
+# =============================================================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# =============================================================================
+# Editors and IDEs
+# =============================================================================
+
+.idea/
+.vscode/
+.vs/
+*.iml
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# =============================================================================
+# Go
+# =============================================================================
+
+# Workspace
+go.work
+go.work.sum
+
+# Dependencies
+vendor/
+
+# Test and coverage artifacts
+*.test
+coverage.html
+coverage.out
+coverage.txt
+*.prof
+*.pprof
+
+# Local build artifacts
+/go/data/
+/go/.cache/
+
+# =============================================================================
+# JavaScript / TypeScript
+# =============================================================================
+
+# Dependencies
+node_modules/
+bower_components/
+
+# Package manager caches
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/install-state.gz
+.yarn/build-state.yml
+
+# Build artifacts
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+.parcel-cache/
+.turbo/
+.vite/
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+
+# Test and coverage artifacts
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# Package archives
+*.tgz
+
+# =============================================================================
+# Rust
+# =============================================================================
+
+/rust/target/
+
+# Formatting backups
+*.rs.bk
+
+# =============================================================================
+# PHP
+# =============================================================================
+
+/php/vendor/
+
+# Test and analysis caches
+.phpunit.cache/
+.phpunit.result.cache
+.php-cs-fixer.cache
+.phpstan.cache
+.psalm/cache/
+
+# Package artifacts
+*.phar
+
+# =============================================================================
+# Java
+# =============================================================================
+
+# Compiled classes and archives
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+/java/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle
+.gradle/
+.gradle-cache/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# JVM crash and diagnostic artifacts
+hs_err_pid*
+replay_pid*
+*.hprof
+
+# =============================================================================
+# .NET
+# =============================================================================
+
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Rr]eleases/
+
+# NuGet artifacts
+*.nupkg
+*.snupkg
+/dotnet/packages/
+
+# Test and coverage artifacts
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# IDE and analysis artifacts
+*.DotSettings.user
+_ReSharper*/
+*.rsuser
+BenchmarkDotNet.Artifacts/
+
+# =============================================================================
+# Python
+# =============================================================================
+
+# Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Packaging
+*.egg
+*.egg-info/
+.eggs/
+*.whl
+pip-wheel-metadata/
+
+# Test and coverage artifacts
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Static analysis and formatting caches
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# =============================================================================
+# C / C++
+# =============================================================================
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Dependency and intermediate files
+*.d
+*.lo
+*.la
+*.lai
+*.slo
+*.ilk
+*.exp
+*.idb
+
+# Coverage and profiling artifacts
+*.gcno
+*.gcda
+*.gcov
+*.profraw
+*.profdata
+gmon.out
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+cmake-build-*/
+CMakeUserPresets.json
+
+# Ninja
+.ninja_deps
+.ninja_log
+
+# Autotools
+autom4te.cache/
+config.log
+config.status
+config.cache
+.deps/
+.libs/
+
+# Conan
+.conan/
+.conan2/

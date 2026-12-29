@@ -1,0 +1,23 @@
+{
+  "name": "@navire-dev/navire-publisher",
+  "version": "0.1.0",
+  "description": "Native JavaScript client for publishing events to Navire",
+  "type": "module",
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "internal",
+    "README.md"
+  ],
+  "exports": {
+    ".": "./index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check index.js && npm test"
+  }
+}

@@ -1,0 +1,20 @@
+#!/bin/sh
+
+set -eu
+
+root=$(git rev-parse --show-toplevel)
+
+. "$root/.hooks/module.sh"
+
+push_input=$(mktemp)
+
+trap 'rm -f "$push_input"' EXIT
+trap 'exit 1' HUP INT TERM
+
+cat >"$push_input"
+
+for module in $MODULES; do
+  hook="$root/$module/.hooks/pre-push.sh"
+  [ -f "$hook" ] || continue
+  sh "$hook" "$@" <"$push_input"
+done

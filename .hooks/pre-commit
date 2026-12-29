@@ -1,0 +1,13 @@
+#!/bin/sh
+
+set -eu
+
+root=$(git rev-parse --show-toplevel)
+
+. "$root/.hooks/module.sh"
+
+for module in $MODULES; do
+  hook="$root/$module/.hooks/pre-commit.sh"
+  [ -f "$hook" ] || continue
+  sh "$hook"
+done

@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a reproducible problem in a client library.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Navire Publisher. Please do not include credentials, tokens, or other sensitive data.
+  - type: input
+    id: language
+    attributes:
+      label: Language and version
+      description: Which client library and version are affected?
+      placeholder: "Rust 0.1.0 / Go v0.1.0 / JavaScript 0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime and version
+      placeholder: "Rust 1.100 / Node.js 22 / Go 1.24"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the observed behavior and the behavior you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Provide the smallest safe example or steps that reproduce the problem.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      description: Include safe error output, with secrets removed.
+      render: text
+    validations:
+      required: false
